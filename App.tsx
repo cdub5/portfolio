@@ -95,7 +95,7 @@ const BrandIcon = ({ name, color }: { name: string, color?: string }) => {
 };
 
 const App: React.FC = () => {
-  const [lang, setLang] = useState<Language>('FR');
+  const [lang, setLang] = useState<Language>('EN');
   const [scrolled, setScrolled] = useState(false);
   const [videoModalOpen, setVideoModalOpen] = useState(false);
   const t = translations[lang];
