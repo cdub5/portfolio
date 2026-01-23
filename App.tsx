@@ -116,8 +116,12 @@ const App: React.FC = () => {
   const toggleLang = () => setLang(prev => prev === 'EN' ? 'FR' : 'EN');
 
   const handleDownloadCV = () => {
-    console.log("Downloading CV...");
-    window.open('#', '_blank');
+    const link = document.createElement('a');
+    link.href = '/CV.pdf';
+    link.download = 'Carl-Frédéric-Dubois-CV.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   const getCategoryIcon = (index: number) => {
